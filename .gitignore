@@ -1,0 +1,14 @@
+build/
+worker-cpp/package/
+worker-cpp/results/
+dist/
+master_state/
+results/benchmarks/logs/
+__pycache__/
+node_modules/
+*.exe
+*.dll
+*.class
+*.zip
+*.csv
+!results/benchmarks/summary.csv

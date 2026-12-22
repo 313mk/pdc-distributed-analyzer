@@ -1,0 +1,12 @@
+https://en.wikipedia.org/wiki/Parallel_computing
+https://en.wikipedia.org/wiki/Distributed_computing
+https://en.wikipedia.org/wiki/Web_crawler
+https://en.wikipedia.org/wiki/Sentiment_analysis
+https://en.wikipedia.org/wiki/Amdahl%27s_law
+https://www.gutenberg.org/files/11/11-0.txt
+https://www.gutenberg.org/files/1342/1342-0.txt
+https://www.python.org/
+https://www.gnu.org/
+https://www.w3.org/standards/
+https://www.rfc-editor.org/rfc/rfc2324.txt
+https://example.com/
